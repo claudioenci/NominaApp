@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8AugjGtfoeI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Miguel\\OneDrive\\Escritorio\\NominaApp\\NominaApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Miguel\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\Miguel\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
